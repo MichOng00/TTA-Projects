@@ -1,0 +1,23 @@
+[project]
+name = "competition"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Michelle 🔸", email = "michelleongshutian@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "opencv-python>=5.1.0.95",
+    "pygame-ce>=2.5.8",
+    "ugot>=0.2.13",
+    "ultralytics>=8.4.228",
+]
+
+[project.scripts]
+competition = "competition:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
