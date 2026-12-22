@@ -1,0 +1,50 @@
+{
+  "width_cm": 300,
+  "depth_cm": 240,
+  "start": { "x_cm": 80, "y_cm": 100 },
+  "obstacles": [
+    { "x_cm": 265, "y_cm": 30, "width_cm": 30, "depth_cm": 30, "height_cm": 30 },
+    { "x_cm": 235, "y_cm": 200, "width_cm": 20, "depth_cm": 20, "height_cm": 20 },
+    { "x_cm": 60, "y_cm": 210, "width_cm": 20, "depth_cm": 20, "height_cm": 20 },
+    { "x_cm": 45, "y_cm": 132.5, "width_cm": 2, "depth_cm": 25, "height_cm": 15 },
+    { "x_cm": 105, "y_cm": 200, "width_cm": 2, "depth_cm": 20, "height_cm": 15 },
+    { "x_cm": 252.5, "y_cm": 175, "width_cm": 25, "depth_cm": 2, "height_cm": 15 }
+  ],
+  "props": [
+    { "shape": "cube", "colour": "blue", "x_cm": 180, "y_cm": 203 },
+    { "shape": "ball", "colour": "green", "x_cm": 110, "y_cm": 25 },
+    { "shape": "cube", "colour": "yellow", "x_cm": 190, "y_cm": 25 },
+    { "shape": "ball", "colour": "red", "x_cm": 110, "y_cm": 130, "size_cm": 10 },
+    { "shape": "ball", "colour": "red", "x_cm": 80, "y_cm": 195 }
+  ],
+  "tracks": [
+    {
+      "points": [
+        [150, 50],
+        [190, 50],
+        { "centre": [190, 80], "turn_deg": 90 },
+        [220, 150],
+        { "centre": [190, 150], "turn_deg": 90 },
+        [175, 180],
+        [125, 180],
+        [110, 180],
+        { "centre": [110, 150], "turn_deg": 90 },
+        [80, 80],
+        { "centre": [110, 80], "turn_deg": 90 },
+        [150, 50]
+      ]
+    },
+    { "points": [[150, 20], [150, 50], [150, 140]] },
+    { "points": [[150, 140], [125, 180]] },
+    { "points": [[150, 140], [175, 180]] }
+  ],
+  "cards": [
+    { "x_cm": 150, "y_cm": 239.85, "facing_deg": 180, "hand": "stone" },
+    { "x_cm": 220, "y_cm": 95, "facing_deg": 90, "face": "B", "emotion": "happy" },
+    { "x_cm": 150, "y_cm": 0.15, "facing_deg": 0, "face": "C", "emotion": "angry" },
+    { "x_cm": 60, "y_cm": 165, "facing_deg": 270, "face": "D", "emotion": "surprised" },
+    { "facing_deg": 90, "x_cm": 240, "y_cm": 125, "face": "A" },
+    { "tag_id": 0, "facing_deg": 180, "x_cm": 125, "y_cm": 190 },
+    { "facing_deg": 180, "x_cm": 125, "y_cm": 189.7, "hand": "chaping" }
+  ]
+}
