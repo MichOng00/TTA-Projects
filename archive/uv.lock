@@ -984,7 +984,7 @@ wheels = [
 
 [[package]]
 name = "ugot-simulator"
-version = "0.15.0"
+version = "0.20.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "grpcio" },
@@ -992,9 +992,9 @@ dependencies = [
     { name = "protobuf" },
     { name = "ugot" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b7/32/cf6e54e29b87fed58620c075be128d5f40f0f3f8ab0d77cc83d5048bb340/ugot_simulator-0.15.0.tar.gz", hash = "sha256:56f057877bc9ccced843700ec3c3454be69d8dbb7fee9ffdb85ffd95cffce5e2", size = 615401, upload-time = "2026-12-21T13:28:10.296Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/98/9923815da310367a4f640f32eb6ab5ff48fb0c82ae5bd76a0212e21cc486/ugot_simulator-0.20.1.tar.gz", hash = "sha256:b142a6bbd419edea83f7a34a6fb389b3855a25306608f7282246b1060bddbf3e", size = 752995, upload-time = "2027-01-02T04:05:33.567Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/74/be20f30131ad970c94f09f92492c9e3498aa0b6f6c055d513df2562533ff/ugot_simulator-0.15.0-py3-none-any.whl", hash = "sha256:de898fb8e4223f0d5f7e028340cb195c7b5c96e85ffcedc3853d1c2e892b4ea0", size = 630182, upload-time = "2026-12-21T13:28:09.148Z" },
+    { url = "https://files.pythonhosted.org/packages/33/71/17336f3a802f57c828e65e8d4016ddc00f5a9cf1ac0288ddef21b8721dd3/ugot_simulator-0.20.1-py3-none-any.whl", hash = "sha256:cbec671d2925d80b514c58e70165cb4f7670032e5673758a153e0b55c5b1ed14", size = 772709, upload-time = "2027-01-02T04:05:32.578Z" },
 ]
 
 [[package]]
