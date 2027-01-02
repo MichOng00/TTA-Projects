@@ -15,7 +15,24 @@
     { "shape": "ball", "colour": "green", "x_cm": 110, "y_cm": 25 },
     { "shape": "cube", "colour": "yellow", "x_cm": 190, "y_cm": 25 },
     { "shape": "ball", "colour": "red", "x_cm": 110, "y_cm": 130, "size_cm": 10 },
-    { "shape": "ball", "colour": "red", "x_cm": 80, "y_cm": 195 }
+    { "shape": "ball", "colour": "red", "x_cm": 80, "y_cm": 195 },
+    { "shape": "cube", "colour": "orange", "x_cm": 70, "y_cm": 125 },
+    { "shape": "cube", "colour": "orange", "x_cm": 75, "y_cm": 130 },
+    { "shape": "cube", "colour": "orange", "x_cm": 84.5, "y_cm": 124.5 },
+    { "shape": "cube", "colour": "orange", "x_cm": 84.5, "y_cm": 135 },
+    { "shape": "cube", "colour": "orange", "x_cm": 79.5, "y_cm": 140 },
+    { "shape": "cube", "colour": "orange", "x_cm": 70, "y_cm": 140 },
+    { "shape": "cube", "colour": "orange", "x_cm": 85, "y_cm": 145 },
+    { "shape": "cube", "colour": "orange", "x_cm": 89.5, "y_cm": 124.5 },
+    { "shape": "cube", "colour": "orange", "x_cm": 75, "y_cm": 155 },
+    { "shape": "cube", "colour": "orange", "x_cm": 70, "y_cm": 150 },
+    { "shape": "cube", "colour": "orange", "x_cm": 85, "y_cm": 155 },
+    { "shape": "cube", "colour": "orange", "x_cm": 80, "y_cm": 150 },
+    { "shape": "cube", "colour": "red", "x_cm": 79.5, "y_cm": 124.5 },
+    { "shape": "cube", "colour": "orange", "x_cm": 75, "y_cm": 119.5 },
+    { "shape": "cube", "colour": "orange", "x_cm": 80, "y_cm": 119.5 },
+    { "shape": "cube", "colour": "orange", "x_cm": 85, "y_cm": 119.5 },
+    { "shape": "cube", "colour": "orange", "x_cm": 90, "y_cm": 119.5 }
   ],
   "tracks": [
     {
